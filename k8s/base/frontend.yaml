@@ -17,7 +17,7 @@ spec:
         runAsNonRoot: true
       containers:
         - name: frontend
-          image: 671096491205.dkr.ecr.ap-south-1.amazonaws.com/ecommerce-frontend:15d0ffe
+          image: 671096491205.dkr.ecr.ap-south-1.amazonaws.com/ecommerce-frontend:21edae0
           ports:
             - containerPort: 8080
           readinessProbe:
