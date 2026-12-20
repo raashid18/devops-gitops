@@ -18,7 +18,7 @@ spec:
         runAsUser: 1000
       containers:
         - name: backend
-          image: 671096491205.dkr.ecr.ap-south-1.amazonaws.com/ecommerce-backend:v1
+          image: 671096491205.dkr.ecr.ap-south-1.amazonaws.com/ecommerce-backend:15d0ffe
           ports:
             - containerPort: 8080
           envFrom:
